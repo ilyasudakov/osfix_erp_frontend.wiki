@@ -67,6 +67,7 @@ const columns = [
     },
   ];
 
+  // useTable
   const [table] = useTable({
     data,
     isLoading,
