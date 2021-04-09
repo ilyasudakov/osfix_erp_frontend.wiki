@@ -1,0 +1,1 @@
+Информация о проекте [здесь](https://github.com/ilyasudakov/osfix_erp_frontend#readme)
