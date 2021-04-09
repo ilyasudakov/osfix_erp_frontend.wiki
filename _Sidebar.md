@@ -3,3 +3,5 @@
 
 # Хуки
 [[useForm]]
+[[useTable]]
+[[useFormWindow]]
