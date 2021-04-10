@@ -29,15 +29,6 @@
 
 - `<DOMElement> sortPanel` - DOM элемент с HTML Select элементом для выбора текущей сортировки.
 
-  Пример:
-
-  ```javascript
-  {
-    curSort: 'date',
-    date: 'desc', // desc | asc
-  }
-  ```
-
 ## Пример использования:
 
 ```javascript
