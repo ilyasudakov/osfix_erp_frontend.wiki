@@ -8,33 +8,52 @@
 
 - `<array> data` - массив данных
 
+- `<object> props` - опции для useSort
+
+- `<array> changableParams` - массив зависимых переменных при изменении которых, useSort запустит сортировку заново.
+
 ## Возвращаемые параметры:
 
-- `<React.Component> table` - компонент Table с переданными столбцами, данными и прочими опциями в useTable
+- `<array> sortedData` - отсортированный изначальный массив данных
+
+- `<object> sortOrder` - объект хранящий данные о текущем сортируемом поле
 
   Пример:
 
   ```javascript
-  const [table] = useTable({
-    data,
-    isLoading,
-    onClick: (item) => onSelect(item),
-    columns: columns,
-    actions: actions,
-    nestedTable: {
-      isLoading,
-      columns: nestedColumns,
-      actions: actionsNested,
-      fieldName: "employees",
-    },
-    options: { fullSize: true },
-  });
+  {
+    curSort: 'date',
+    date: 'desc', // desc | asc
+  }
+  ```
 
-  return <div>{table}</div>;
+- `<DOMElement> sortPanel` - DOM элемент с HTML Select элементом для выбора текущей сортировки.
+
+  Пример:
+
+  ```javascript
+  {
+    curSort: 'date',
+    date: 'desc', // desc | asc
+  }
   ```
 
 ## Пример использования:
 
 ```javascript
-
+const { sortPanel, sortedData } = useSort(
+  data,
+  {
+    ignoreURL: false,
+    sortOrder: {
+      curSort: "date",
+      date: "asc",
+    },
+    sortOptions: [
+      { value: "date asc", text: "По дате (убыв.)" },
+      { value: "date desc", text: "По дате (возр.)" },
+    ],
+  },
+  [data, curPage, searchQuery]
+);
 ```
