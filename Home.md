@@ -7,3 +7,5 @@
 [[useTable]]
 
 [[useFormWindow]]
+
+[[useSort]]
