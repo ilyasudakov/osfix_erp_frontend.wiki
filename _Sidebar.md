@@ -9,6 +9,8 @@
 
 [[useTable]]
 
-[[useFormWindow]]
-
 [[useSort]]
+
+[[usePagination]]
+
+[[useFormWindow]]
