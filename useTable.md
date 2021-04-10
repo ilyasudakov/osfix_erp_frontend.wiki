@@ -54,10 +54,63 @@
   Пример:
 
   ```javascript
-  const loading = {
-    isLoading,
-    itemsPerPage: 20, //опционально
+  {
+    ...rest,
+    loading: {
+      isLoading,
+      itemsPerPage: 20, //опционально
+    }
   };
+  ```
+
+- `nestedTable` - Объект с данными о вложенной таблице
+
+  Пример:
+
+  ```javascript
+  {
+    ...rest,
+    nestedTable: {
+      isLoading,
+      columns: nestedColumns,
+      actions: actionsNested,
+      fieldName: 'employees',
+    },
+  };
+  ```
+
+- `onClick` - функция, вызываемая при нажатии на ряд таблицы
+
+  Пример:
+
+  ```javascript
+  {
+    ...rest,
+    onClick: (item) => onSelect(item),
+  }
+  ```
+
+- `options` - объект с опциями для таблицы
+
+  Пример:
+
+  ```javascript
+  {
+    ...rest,
+    options: { fullSize: true, fullBorders: true },
+  }
+  ```
+
+- `dependancy` - массив переменных, при изменении которых useTable запустит ререндер
+
+  Пример:
+
+  ```javascript
+  {
+    ...rest,
+    dependancy: [], //default
+    dependancy: [searchQuery], //При изменении searchQuery - ререндер Table
+  }
   ```
 
 ## Пример использования:
