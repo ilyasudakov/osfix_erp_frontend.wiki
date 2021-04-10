@@ -6,6 +6,8 @@
 
 [[useTable]]
 
-[[useFormWindow]]
+[[usePagination]]
 
 [[useSort]]
+
+[[useFormWindow]]
