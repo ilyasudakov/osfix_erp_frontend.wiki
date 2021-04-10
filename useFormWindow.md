@@ -42,6 +42,14 @@
   <div>{formWindow}</div>
   ```
 
+- `<bool> showWindow` - булеан переменная, показывающая открыто ли окно FormWindow.
+
+  Пример:
+
+  ```javascript
+  <div>{formWindow}</div>
+  ```
+
 ## Пример использования:
 
 ```javascript
