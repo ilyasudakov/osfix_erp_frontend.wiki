@@ -10,3 +10,5 @@
 [[useTable]]
 
 [[useFormWindow]]
+
+[[useSort]]
