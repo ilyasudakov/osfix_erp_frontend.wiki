@@ -2,7 +2,7 @@
 
 ## Использование
 
-`import { useTable} from 'Utils/hooks';`
+`import { useTable } from 'Utils/hooks';`
 
 ## Принимаемые параметры:
 
