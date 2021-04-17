@@ -19,5 +19,5 @@
 # Storybook
 [Перейти на Storybook документацию](https://ilyasudakov.github.io/osfix_erp_frontend)
 
-#Виджет обновлений
+# Виджет обновлений
 [[Виджет-обновлений]]
