@@ -14,3 +14,7 @@
 [[usePagination]]
 
 [[useFormWindow]]
+
+# Остальное
+
+[[Виджет-обновлений]]
