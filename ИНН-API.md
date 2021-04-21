@@ -1,0 +1,1 @@
+Используется следующий API: https://dadata.ru/api/find-party/
